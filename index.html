@@ -259,7 +259,7 @@ html[lang=en] h1{font-size:clamp(38px,4.4vw,58px)}
       </form>
       <div class="done" id="done" hidden><b data-i18n="done.title">사전 예약을 마친 기기입니다</b><span id="done-body" data-i18n="done.body">사전 예약은 기기당 1번만 할 수 있습니다. 출시 소식은 디스코드에서 알려 드립니다.</span></div>
       <div class="mine" id="mine" hidden><img src="assets/ui/Icon13.png" alt=""><div><small data-i18n="mine.label">내 사전 예약</small><b id="mine-name"></b> · <span id="mine-no"></span></div></div>
-      <a class="btn cta" href="https://discord.gg/X4HGgz5Av5" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h12v9H7l-3 3v-3H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span data-i18n="cta">디스코드에서 CBT 일정 받기</span> ↗</a>
+      <a class="btn cta" href="https://discord.gg/X4HGgz5Av5" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h12v9H7l-3 3v-3H2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span data-i18n="cta">디스코드에서 최신 소식 받기</span> ↗</a>
     </div>
     <div class="scene">
       <span class="scene-label"><i class="dot"></i><span data-i18n="scene.label">현재 사전 예약</span></span>
@@ -345,7 +345,7 @@ const TEXT = {
     "label.email": "이메일", "ph.email": "이메일 주소 입력", "label.email2": "이메일 확인", "roster.email": "이메일",
     "hint.email": "사전 예약은 기기당 1번만 할 수 있습니다. 이메일 주소는 명단에 표시되지 않으며, 닉네임 입력 안내를 보내 드리는 데 사용하고 2개월 후 삭제됩니다.",
     submit: "사전 예약 ›", "hint.default": "사전 예약은 기기당 1번만 할 수 있습니다. 명단에는 닉네임의 절반이 별(*)로 가려집니다.",
-    "done.title": "사전 예약을 마친 기기입니다", cta: "디스코드에서 CBT 일정 받기", "done.body": "사전 예약은 기기당 1번만 할 수 있습니다. 출시 소식은 디스코드에서 알려 드립니다.",
+    "done.title": "사전 예약을 마친 기기입니다", cta: "디스코드에서 최신 소식 받기", "done.body": "사전 예약은 기기당 1번만 할 수 있습니다. 출시 소식은 디스코드에서 알려 드립니다.",
     "mine.label": "내 사전 예약", "mine.no": "{n}번째 예약", "mine.done": "등록 완료",
     "scene.label": "현재 사전 예약", "scene.unit": "명", "scene.loading": "명단을 불러오는 중입니다…",
     "scene.ok": "출시 소식은 디스코드에서 가장 먼저 알려 드립니다.", "scene.empty": "첫 번째 사전 예약자를 기다리고 있습니다.",
@@ -364,7 +364,7 @@ const TEXT = {
     "done.body.email": "닉네임 입력 안내를 예약하신 이메일로 보내 드리겠습니다. 이메일 주소는 2개월 후 삭제됩니다. 출시 소식은 디스코드에서 알려 드립니다.",
     "err.email.empty": "이메일 주소를 입력해 주세요.", "err.email.bad": "이메일 주소를 정확히 입력해 주세요.", "err.email.mismatch": "두 이메일 주소가 일치하지 않습니다. 오타가 없는지 확인해 주세요.",
     "err.email.duplicate": "이미 사전 예약된 이메일입니다.", "success.email": "이메일로 사전 예약이 완료되었습니다. 닉네임 입력 안내를 이메일로 보내 드리겠습니다.",
-    sending: "사전 예약을 등록하는 중입니다…", success: "{name} 님, 사전 예약이 완료되었습니다.", toast: "사전 예약이 완료되었습니다. CBT 일정은 디스코드에서 안내해 드립니다.",
+    sending: "사전 예약을 등록하는 중입니다…", success: "{name} 님, 사전 예약이 완료되었습니다.", toast: "사전 예약이 완료되었습니다. 최신 소식은 디스코드에서 안내해 드립니다.",
     "match.ok": "✓ 일치합니다", "match.no": "일치하지 않습니다",
   },
   en: {
@@ -380,7 +380,7 @@ const TEXT = {
     "label.email": "Email", "ph.email": "Enter your email address", "label.email2": "Confirm email", "roster.email": "Email",
     "hint.email": "One pre-registration per device. Your email address is never shown on the roster. We'll use it to send you a link to enter your nickname, and delete it after 2 months.",
     submit: "Pre-register ›", "hint.default": "One pre-registration per device. Half of each nickname is hidden with * on the roster.",
-    "done.title": "This device is already pre-registered", cta: "Get the CBT schedule on Discord", "done.body": "Each device can pre-register once. Launch news will be posted on Discord.",
+    "done.title": "This device is already pre-registered", cta: "Get the latest news on Discord", "done.body": "Each device can pre-register once. Launch news will be posted on Discord.",
     "mine.label": "My pre-registration", "mine.no": "#{n} to sign up", "mine.done": "Registered",
     "scene.label": "Pre-registered so far", "scene.unit": "players", "scene.loading": "Loading the roster…",
     "scene.ok": "Launch news goes out first on Discord.", "scene.empty": "Waiting for the first sign-up.",
@@ -399,7 +399,7 @@ const TEXT = {
     "done.body.email": "We'll email you a link to enter your nickname. Your email address is deleted after 2 months. Launch news will be posted on Discord.",
     "err.email.empty": "Please enter your email address.", "err.email.bad": "Please enter a valid email address.", "err.email.mismatch": "The two email addresses don't match. Please check for typos.",
     "err.email.duplicate": "That email is already pre-registered.", "success.email": "You're pre-registered by email. We'll email you a link to enter your nickname.",
-    sending: "Registering…", success: "You're in, {name}! Pre-registration complete.", toast: "Pre-registration complete. The CBT schedule will be announced on Discord.",
+    sending: "Registering…", success: "You're in, {name}! Pre-registration complete.", toast: "Pre-registration complete. The latest news will be posted on Discord.",
     "match.ok": "✓ Matches", "match.no": "Doesn't match",
   },
 };
